@@ -10,29 +10,48 @@
 
 <body class="h-screen bg-[#F6EFE4]">
 
-    <nav class="border-2 border-[#EBDDC6] bg-[#F6EFE4] rounded-lg mx-3 ">
-        <div class="flex items-center">
-            <div class="ml-10 bg-[#3B2A20] rounded-full p-1"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                    height="18px" width="18px" fill="#F6EFE4">
-                    <path
-                        d="M6.98,22Q6.2,22 5.64,21.49T5,20.23L3,2H21L19,20.23q-0.07,0.75-0.64,1.26T17.03,22H6.98ZM5.9,10L7,20H17l1.1-10H5.9ZM5.65,8h12.7l0.4-4H5.25l0.4,4Zm5.75,8.75q-0.25-0.25-0.25-0.6q0-0.37 0.21-0.86T12,14.18q0.43,0.63 0.64,1.11t0.21,0.86q0,0.35-0.25,0.6T12,17t-0.6-0.25Zm2.63,1.43q0.83-0.82 0.83-2.03q0-1.02-0.66-2.22Q13.53,12.73 12,11q-1.52,1.72-2.19,2.92q-0.66,1.2-0.66,2.22q0,1.2 0.83,2.03T12,19t2.03-0.82ZM5.9,20H18.1H17H7H5.9Z" />
-                </svg></div>
-            <p class="flex p-2 text-[#2E1F17] font-bold font-serif text-2xl w-full"> Cozy Cafe</p>
+        <nav class="border-2 border-[#EBDDC6] bg-[#F6EFE4] rounded-lg mx-3 mt-3">
 
-            <div class="flex items-center w-full justify-end gap-6 mr-10">
+        <div class="flex flex-col sm:flex-row items-center px-4 sm:px-0 py-3 sm:py-0">
+
+            <div class="flex items-center w-full sm:w-auto">
+
+                <div class="sm:ml-10 bg-[#3B2A20] rounded-full p-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                        height="18px" width="18px" fill="#F6EFE4">
+                        <path
+                            d="M6.98,22Q6.2,22 5.64,21.49T5,20.23L3,2H21L19,20.23q-0.07,0.75-0.64,1.26T17.03,22H6.98ZM5.9,10L7,20H17l1.1-10H5.9Z" />
+                    </svg>
+                </div>
+
+                <p class="flex p-2 text-[#2E1F17] font-bold font-serif text-2xl">
+                    Cozy Cafe
+                </p>
+
+            </div>
+
+            <div class="flex items-center w-full justify-center sm:justify-end gap-5 sm:gap-6 sm:mr-10 mt-3 sm:mt-0 flex-wrap">
+
                 <a href="Home.html"
                     class="text-[#2E1F17] font-bold font-serif hover:text-[#B35A1F] cursor-pointer duration-300">Home</a>
+
                 <a href="Menu.html"
                     class="text-[#2E1F17] font-bold font-serif hover:text-[#B35A1F] cursor-pointer duration-300">Menu</a>
+
                 <a href="About.html"
                     class="text-[#2E1F17] font-bold font-serif hover:text-[#B35A1F] cursor-pointer duration-300">About</a>
+
                 <a href="Contact.html"
                     class="text-[#2E1F17] font-bold font-serif hover:text-[#B35A1F] cursor-pointer duration-300">Contact</a>
+
             </div>
+
         </div>
     </nav>
 
-    <section class="bg-[#3B2A20] w-full min-h-[160px] mx-3">
+
+    <!-- About Heading -->
+    <section class="bg-[#3B2A20] w-full min-h-[160px] mt-3">
 
         <div class="grid justify-items-center content-center min-h-[160px]">
 
@@ -43,138 +62,206 @@
             <p class="text-[#F6EFE4] text-xs mt-2">
                 The people behind your cup
             </p>
+
         </div>
     </section>
 
 
-    <article class="flex ">
+    <!-- Our Story -->
+    <article class="flex flex-col md:flex-row items-center gap-8 md:gap-12 px-6 sm:px-10 md:px-16 lg:px-20 py-12 md:py-16">
 
-        <div class="gird grid-cols-3 ml-20 mt-28">
-            <p class="text-[#B35A1F] font-black font-mono">OUR STORY</p>
-            <p class="text-4xl mt-2 text-[#3B2A20] font-serif font-bold">Started with one small counter</p>
-            <p class="text-[#3B2A20] text-sm mt-2">Pocket Cafe began in 2020 as a tiny coffee counter with a simple <br>
-                belief: a good cup can change your whole
-                day. Today it is a <br> neighbourhood spot where friends meet, students study and everyone <br> is
-                greeted by
-                name.</p>
+        <div class="w-full md:w-1/2">
+
+            <p class="text-[#B35A1F] font-black font-mono">
+                OUR STORY
+            </p>
+
+            <p class="text-3xl sm:text-4xl mt-2 text-[#3B2A20] font-serif font-bold">
+                Started with one small counter
+            </p>
+
+            <p class="text-[#3B2A20] text-sm mt-2 leading-6">
+                Pocket Cafe began in 2020 as a tiny coffee counter with a simple
+                belief: a good cup can change your whole day. Today it is a
+                neighbourhood spot where friends meet, students study and everyone
+                is greeted by name.
+            </p>
+
         </div>
 
-        <div>
+        <div class="w-full md:w-1/2 flex justify-center md:justify-start">
+
             <img src="Cafe_Barista_Hero.jpg" alt="cafe hero"
-                class="mt-16 h-80 w-80 object-center  object-cover rounded-xl ml-24 transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
+                class="w-full max-w-[400px] h-64 sm:h-80 object-center object-cover rounded-xl transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
+
         </div>
+
     </article>
 
-    <br>
-    <br>
-    <br>
 
-    <main class="bg-[#EBDDC6] min-h-[300px] w-full flex ">
+    <!-- Meet The Team -->
+    <main class="bg-[#EBDDC6] min-h-[300px] w-full">
 
-    <div class="flex flex-col ml-20 mt-14 mb-8">
+        <div class="flex flex-col px-6 sm:px-10 md:px-16 lg:px-20 py-12">
 
-        <h2 class="text-4xl text-[#3B2A20] font-serif font-bold">Meet The Team</h2>
-        <p class="text-[#3B2A20] mt-3 text-sm">Friendly faces behind the bar</p>
+            <h2 class="text-3xl sm:text-4xl text-[#3B2A20] font-serif font-bold">
+                Meet The Team
+            </h2>
 
-        <div class="grid grid-cols-4 gap-12 ">
+            <p class="text-[#3B2A20] mt-3 text-sm">
+                Friendly faces behind the bar
+            </p>
 
-            
-            <div
-                class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] mt-6  transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer h-fit">
-                <img src="Aarav_Mehta.jpg" alt="Cafe Staff" class="w-full h-48 object-cover object-center">
 
-                <div class="p-3">
-                    <h3 class="font-bold font-serif text-lg text-center">Aarav Mehta</h3>
-                    <p class="text-sm text-[#3B2A20] text-center mt-1">Owner</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-8">
+
+                <!-- Aarav -->
+                <div class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] mt-6 transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer h-fit">
+
+                    <img src="Aarav_Mehta.jpg" alt="Cafe Staff"
+                        class="w-full h-48 object-cover object-center">
+
+                    <div class="p-3">
+
+                        <h3 class="font-bold font-serif text-lg text-center">
+                            Aarav Mehta
+                        </h3>
+
+                        <p class="text-sm text-[#3B2A20] text-center mt-1">
+                            Owner
+                        </p>
+
+                    </div>
                 </div>
-            </div>
 
-            <div
-                class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] h-fit mt-6  transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
-                <img src="Sara_Khan.jpg" alt="Cafe Staff" class="w-full h-48 object-cover object-center">
 
-                <div class="p-3">
-                    <h3 class="font-bold font-serif text-lg text-center">Sara Khan</h3>
-                    <p class="text-sm text-[#3B2A20] text-center">Head Barista</p>
+                <!-- Sara -->
+                <div class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] h-fit mt-6 transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
+
+                    <img src="Sara_Khan.jpg" alt="Cafe Staff"
+                        class="w-full h-48 object-cover object-center">
+
+                    <div class="p-3">
+
+                        <h3 class="font-bold font-serif text-lg text-center">
+                            Sara Khan
+                        </h3>
+
+                        <p class="text-sm text-[#3B2A20] text-center mt-1">
+                            Head Barista
+                        </p>
+
+                    </div>
                 </div>
-            </div>
 
-            <div
-                class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] h-fit mt-6  transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
-                <img src="Rohan_Nair.jpg" alt="cafe Staff" class="w-full h-48 object-cover object-center">
 
-                <div class="p-3">
-                    <h3 class="font-bold font-serif text-lg text-center">Rohan Nair</h3>
-                    <p class="text-sm text-[#3B2A20] text-center">Pastry Chef</p>
+                <!-- Rohan -->
+                <div class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] h-fit mt-6 transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
+
+                    <img src="Rohan_Nair.jpg" alt="cafe Staff"
+                        class="w-full h-48 object-cover object-center">
+
+                    <div class="p-3">
+
+                        <h3 class="font-bold font-serif text-lg text-center">
+                            Rohan Nair
+                        </h3>
+
+                        <p class="text-sm text-[#3B2A20] text-center mt-1">
+                            Pastry Chef
+                        </p>
+
+                    </div>
                 </div>
-            </div>
 
-            <div
-                class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] h-fit mt-6  transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
-                <img src="Meera_Iyer.jpg" alt="Cafe Staff" class="w-full h-48 object-cover object-center">
 
-                <div class="p-3">
-                    <h3 class="font-bold font-serif text-lg text-center">Meera Iyer</h3>
-                    <p class="text-sm text-[#3B2A20] text-center">Cafe Manager</p>
+                <!-- Meera -->
+                <div class="bg-[#F6EFE4] rounded-xl overflow-hidden border-2 border-[#EBDDC6] h-fit mt-6 transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
+
+                    <img src="Meera_Iyer.jpg" alt="cafe Staff"
+                        class="w-full h-48 object-cover object-center">
+
+                    <div class="p-3">
+
+                        <h3 class="font-bold font-serif text-lg text-center">
+                            Meera Iyer
+                        </h3>
+
+                        <p class="text-sm text-[#3B2A20] text-center mt-1">
+                            Cafe Manager
+                        </p>
+
+                    </div>
                 </div>
+
             </div>
         </div>
-    </div>
-</main>
+    </main>
 
-<section class="px-8 md:px-14 py-16">
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <!-- Our Journey & Fun Facts -->
+    <section class="px-6 sm:px-10 md:px-14 py-12 md:py-16">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 items-center">
 
             <!-- Milestones -->
             <div>
+
                 <p class="text-[#B35A1F] text-xs font-bold tracking-widest mb-4">
                     OUR JOURNEY
                 </p>
 
-                <h1 class="text-4xl font-bold text-[#3B2A20] font-serif mb-8">
+                <h1 class="text-3xl sm:text-4xl font-bold text-[#3B2A20] font-serif mb-8">
                     Milestones
                 </h1>
 
-                <div class="border-l-2 border-[#EBDDC6] ml-1 space-y-7 ">
+                <div class="border-l-2 border-[#EBDDC6] ml-1 space-y-7">
 
                     <!-- 2020 -->
                     <div class="relative pl-7">
+
                         <div class="absolute -left-[7px] top-2 w-3 h-3 bg-[#B35A1F] rounded-full"></div>
 
                         <h2 class="text-3xl font-serif text-[#B35A1F] font-bold">
                             2020
                         </h2>
 
-                        <p class="text-[#3B2A20] ">
+                        <p class="text-[#3B2A20]">
                             Cafe started
                         </p>
+
                     </div>
+
 
                     <!-- 2022 -->
                     <div class="relative pl-7">
+
                         <div class="absolute -left-[7px] top-2 w-3 h-3 bg-[#B35A1F] rounded-full"></div>
 
                         <h2 class="text-3xl font-serif text-[#B35A1F] font-bold">
                             2022
                         </h2>
 
-                        <p class="text-[#3B2A20] ">
+                        <p class="text-[#3B2A20]">
                             Second branch opened
                         </p>
+
                     </div>
+
 
                     <!-- 2024 -->
                     <div class="relative pl-7">
+
                         <div class="absolute -left-[7px] top-2 w-3 h-3 bg-[#B35A1F] rounded-full"></div>
 
                         <h2 class="text-3xl font-serif text-[#B35A1F] font-bold">
                             2024
                         </h2>
 
-                        <p class="text-[#3B2A20] ">
+                        <p class="text-[#3B2A20]">
                             Launched new menu
                         </p>
+
                     </div>
 
                 </div>
@@ -182,13 +269,13 @@
 
 
             <!-- Coffee Facts Card -->
-            <div class="bg-[#fdfcfb] border border-[#EBDDC6] rounded-2xl p-8 shadow-sm hover:border-[#B35A1F] hover:shadow-[#B35A1F] transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
+            <div class="bg-[#fdfcfb] border border-[#EBDDC6] rounded-2xl p-6 sm:p-8 shadow-sm hover:border-[#B35A1F] hover:shadow-[#B35A1F] transition duration-300 hover:-translate-y-1 hover:-translate-x-1 cursor-pointer">
 
                 <p class="text-[#B35A1F] text-xs font-bold tracking-widest mb-4">
                     FUN FACTS
                 </p>
 
-                <h1 class="text-3xl md:text-4xl font-bold font-serif text-[#3B2A20] mb-6">
+                <h1 class="text-3xl sm:text-4xl font-bold font-serif text-[#3B2A20] mb-6">
                     Coffee, explained
                 </h1>
 
@@ -218,54 +305,118 @@
                         <span class="text-[#B35A1F]">•</span>
                         <span>Coffee was first discovered in Ethiopia.</span>
                     </li>
+
                 </ul>
+
             </div>
+
         </div>
     </section>
 
-    <footer class="bg-[#2E1F17] text-[#F6EFE4] mx-3 w-full rounded-b-lg min-h-[170px]">
-        <div class="flex justify-around">
 
+    <!-- Footer -->
+    <footer class="bg-[#2E1F17] text-[#F6EFE4] mx-3 rounded-b-lg min-h-[170px]">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 px-6 sm:px-10 py-6">
+
+            <!-- Cafe -->
             <div class="grid">
-                <p class="font-bold font-serif mt-6">Cozy Cafe</p>
-                <p class="text-xs">Small Cup, Big mood.</p>
+
+                <p class="font-bold font-serif">
+                    Cozy Cafe
+                </p>
+
+                <p class="text-xs">
+                    Small Cup, Big mood.
+                </p>
+
                 <div class="flex gap-2">
-                    <div
-                        class="border border-[#F6EFE4] rounded-full p-3 text-xs w-6 h-6 flex justify-center items-center mt-1">
-                        IG</div>
-                    <div
-                        class="border border-[#F6EFE4] rounded-full p-3 text-xs w-6 h-6 flex justify-center items-center mt-1">
-                        FB</div>
-                    <div
-                        class="border border-[#F6EFE4] rounded-full p-3 text-xs w-6 h-6 flex justify-center items-center mt-1">
-                        X</div>
+
+                    <div class="border border-[#F6EFE4] rounded-full p-3 text-xs w-6 h-6 flex justify-center items-center mt-1">
+                        IG
+                    </div>
+
+                    <div class="border border-[#F6EFE4] rounded-full p-3 text-xs w-6 h-6 flex justify-center items-center mt-1">
+                        FB
+                    </div>
+
+                    <div class="border border-[#F6EFE4] rounded-full p-3 text-xs w-6 h-6 flex justify-center items-center mt-1">
+                        X
+                    </div>
+
                 </div>
+
             </div>
 
+
+            <!-- Visit -->
             <div class="grid gap-1">
-                <p class="font-bold font-serif mt-6">Visit</p>
-                <p class="mb-8 text-xs">12 Bean Street, Bandra West <br> Mumbai 400050</p>
+
+                <p class="font-bold font-serif">
+                    Visit
+                </p>
+
+                <p class="mb-2 text-xs">
+                    12 Bean Street, Bandra West
+                    <br>
+                    Mumbai 400050
+                </p>
+
             </div>
 
-            <div class="">
-                <p class="font-bold font-serif mt-6">Opening hours</p>
-                <p class="text-xs mt-2">Mon–Fri: 8 AM – 10 PM</p>
-                <p class="text-xs mt-1">Mon–Fri: 8 AM – 10 PM</p>
-            </div>
 
+            <!-- Opening Hours -->
             <div>
-                <p class="font-bold font-serif mt-6">Call</p>
-                <p class="underline text-xs mt-2">+91 98765 43210</p>
-                <p class="underline text-xs mt-1">hello@pocketcafe.com</p>
+
+                <p class="font-bold font-serif">
+                    Opening hours
+                </p>
+
+                <p class="text-xs mt-2">
+                    Mon–Fri: 8 AM – 10 PM
+                </p>
+
+                <p class="text-xs mt-1">
+                    Mon–Fri: 8 AM – 10 PM
+                </p>
+
             </div>
+
+
+            <!-- Call -->
+            <div>
+
+                <p class="font-bold font-serif">
+                    Call
+                </p>
+
+                <p class="underline text-xs mt-2">
+                    +91 98765 43210
+                </p>
+
+                <p class="underline text-xs mt-1">
+                    hello@pocketcafe.com
+                </p>
+
+            </div>
+
         </div>
 
-        <div class="mx-14 mt-4 ">
+
+        <div class="mx-6 sm:mx-10 pb-4">
+
             <hr class="border-[#6a5041] border-t-2">
-            <p class="text-xs text-[#F6EFE4] mt-2 ml-1">2026 Cozy Cafe.All rights reserved.</p>
+
+            <p class="text-xs text-[#F6EFE4] mt-2 ml-1">
+                2026 Cozy Cafe.All rights reserved.
+            </p>
+
         </div>
 
     </footer>
+
+
+    
 </body>
 
 </html>
